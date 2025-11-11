@@ -1,0 +1,14 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "this is nodejs backend",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm start"
+  },
+  "author": "ved prakash",
+  "license": "ISC",
+  "dependencies": {
+    "mongodb": "^7.0.0"
+  }
+}
